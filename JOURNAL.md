@@ -50,3 +50,7 @@ Song to Atari was built in a session of its own, and Michael put it live. It mov
 ### 10. Film to Atari joins the watching section
 
 Michael said Film to Atari is live. It has six films to watch or save, so it moved up beside the picture house, and "Coming soon" is gone from the page. Converting a visitor's own clip is not built yet, and the page says it comes later.
+
+### 11. Switchbox Radio, with a note
+
+Michael asked for the radio station to be on the page too, with a note that it plays more than Atari sound. It has a line at the end of the listening section.
