@@ -38,3 +38,7 @@ Michael asked whether MovieCart is hardware. It is: a cartridge with a card slot
 ### 7. Film to Atari and the picture house open
 
 Film to Atari was built in a session of its own and went live with the horse playing from a cartridge; that session changed its card here. The All-Day Picture House was built the same day, runs on Michael's own server, and now has a section of its own with the line to type.
+
+### 8. Look, watch, listen first
+
+Michael asked for the picture house to come above Cartwright and Title Cart: looking, watching and listening are what the page is about, and those two belong but matter less here. The songs moved up as well, and the two workshop tools have a section of their own below.
