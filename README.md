@@ -2,7 +2,7 @@
 
 *Imagine everything reached you through an Atari 2600.*
 
-The front page for the RetroVerse Studios tools that take something you already have and turn it into its Atari 2600 version. The tools live in their own repositories; this one holds only the page. Its address will be <https://2600-goggles.retroverse.studio/>.
+The front page for the RetroVerse Studios tools that take something you already have and turn it into its Atari 2600 version. The tools live in their own repositories; this one holds only the page. It is at <https://2600-goggles.retroverse.studio/>.
 
 | You have | Tool | State |
 | --- | --- | --- |

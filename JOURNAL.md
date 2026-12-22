@@ -14,7 +14,7 @@ The model said yes to the page, and suggested arranging it by what the visitor h
 
 Michael asked about using MovieCart, by Lodef Mode, instead of starting again: is its GPL 2 licence good or bad, and should we fork it? He also asked for a film streaming all day from his own server.
 
-The model looked at the repository. MovieCart is active, with a new version in December 2025 and a fix in January 2026. It needs its own cartridge hardware, and a 30-second film in its format is about 4.5 MB, too big for an ordinary cartridge file. The encoder's main source file carries a second licence that allows its use only with TouchDesigner. So: no fork. The plan for Film to Atari is our own converter that can save both an ordinary cartridge and a MovieCart file.
+The model looked at the repository. MovieCart is active, with a new version in December 2025 and a fix in January 2026. It needs its own cartridge hardware, and a 30-second film in its format is about 4.5 MB, too big for an ordinary cartridge file. The encoder's main source file carries a second licence that allows its use only with TouchDesigner. So: no fork. The model's plan for Film to Atari was our own converter that can save both an ordinary cartridge and a MovieCart file.
 
 ### 3. The page
 
@@ -26,3 +26,7 @@ Taking the goggles off changes the whole page, not only the film.
 
 - It said earlier in the day that it could not tell which chip MovieCart uses. The repository says: a Microchip dsPIC33.
 - Its first run of the horse program failed because the shell passed two settings as one.
+
+### 5. Publishing, and films get their own session
+
+Michael chose to publish, and to build Film to Atari on MovieCart: the hard work is done, and that is how open source works. So MovieCart files come first and an ordinary cartridge later. The converter will still be our own, because of the encoder's second licence. That work moves to a session of its own.
