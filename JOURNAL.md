@@ -54,3 +54,7 @@ Michael said Film to Atari is live. It has six films to watch or save, so it mov
 ### 11. Switchbox Radio, with a note
 
 Michael asked for the radio station to be on the page too, with a note that it plays more than Atari sound. It has a line at the end of the listening section.
+
+### 12. A review: your own things first
+
+Michael asked for a review of the page. The model found that the best offer, bringing something of your own, was hard to find: two of the four converters were further down. Michael agreed to its list. The four now sit together at the top, with a button that goes to them. Watching and listening are for enjoying what is already made. Sections are named after what they hold. The caption no longer says 40 blocks is all the console can draw, since Film to Atari draws 96. The tools now link back here.
