@@ -48,8 +48,6 @@ a.card:hover { border-color: var(--hot); color: var(--text); }
 .card div { padding: 16px 20px 20px; }
 .have { color: var(--muted); margin: 0; font-size: 15px; }
 h3 { font-size: 22px; margin: 2px 0 8px; } .card p:last-child { margin: 0; }
-.soon { border-style: dashed; }
-.soon .have::after { content: "Coming soon"; float: right; color: var(--text); font-weight: 700; }
 .show { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 36px; align-items: center; }
 .next { margin-top: 52px; }
 .show img { width: 100%; height: auto; image-rendering: pixelated; display: block; border-radius: var(--round); }

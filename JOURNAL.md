@@ -46,3 +46,7 @@ Michael asked for the picture house to come above Cartwright and Title Cart: loo
 ### 9. Song to Atari goes live
 
 Song to Atari was built in a session of its own, and Michael put it live. It moves from "Coming soon" to the top of the listening section, above Two Voices. Film to Atari stays under "Coming soon" while he works on how its films look; its card now says that six films play.
+
+### 10. Film to Atari joins the watching section
+
+Michael said Film to Atari is live. It has six films to watch or save, so it moved up beside the picture house, and "Coming soon" is gone from the page. Converting a visitor's own clip is not built yet, and the page says it comes later.
