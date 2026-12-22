@@ -34,3 +34,7 @@ Michael chose to publish, and to build Film to Atari on MovieCart: the hard work
 ### 6. The ordinary cartridge after all
 
 Michael asked whether MovieCart is hardware. It is: a cartridge with a card slot and a small processor that feeds the console. The model should have said what that meant for his own consoles before he chose. It then suggested an ordinary cartridge first. Michael agreed and saw a simpler way: Picture Cart already converts one picture, so convert the film frame by frame and join them, with no MovieCart at all. That is now the plan.
+
+### 7. Film to Atari and the picture house open
+
+Film to Atari was built in a session of its own and went live with the horse playing from a cartridge; that session changed its card here. The All-Day Picture House was built the same day, runs on Michael's own server, and now has a section of its own with the line to type.
