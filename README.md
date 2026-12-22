@@ -18,11 +18,13 @@ The front page for the RetroVerse Studios tools that take something you already 
 
 ## Working on it
 
-`site/` is the whole site, served as it stands. `make serve` shows it, `make test` tries it in Chrome, `make pages` rebuilds the AI statement and journal pages, and `make horse` rebuilds the film at the top. The [Makefile](Makefile) says what each one needs.
+`site/` is the whole site, served as it stands. `make serve` shows it, `make test` tries it in Chrome, `make pages` rebuilds the AI statement and journal pages, `make horse` rebuilds the film at the top, and `make pairs` rebuilds the pictures that change when the goggles come off. The [Makefile](Makefile) says what each one needs.
 
 ## Credits
 
 The horse is from Eadweard Muybridge's *The Horse in Motion* (1878), in the public domain, from [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:The_Horse_in_Motion_high_res.jpg).
+
+The Earth is [Earthrise](https://images.nasa.gov/details/as08-14-2383), taken by the crew of Apollo 8 in 1968. Credit: NASA, which does not endorse this project. The film stills are from *A Trip to the Moon* (1902), *The Great Train Robbery* (1903) and the Lumière *Serpentine Dance* (about 1899), all in the public domain.
 
 ## Who made this, and how
 

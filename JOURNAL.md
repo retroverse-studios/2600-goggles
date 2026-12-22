@@ -58,3 +58,9 @@ Michael asked for the radio station to be on the page too, with a note that it p
 ### 12. A review: your own things first
 
 Michael asked for a review of the page. The model found that the best offer, bringing something of your own, was hard to find: two of the four converters were further down. Michael agreed to its list. The four now sit together at the top, with a button that goes to them. Watching and listening are for enjoying what is already made. Sections are named after what they hold. The caption no longer says 40 blocks is all the console can draw, since Film to Atari draws 96. The tools now link back here.
+
+### 13. The goggles work on the other pictures
+
+The last idea from the review: taking the goggles off now changes six more pictures into what they came from. The Earth is NASA's photo, the outlaw, the dancer and the moon are the film frames, the coloured dots are the photo of the horse, and the song is written music. A second button follows the visitor down the page.
+
+Picture Cart's lighthouse gave way to the Earth, which is a real photo and what Picture Cart now opens with. The Earth took three tries: stretched, then small and grey, then close up in 40 blocks. The test caught the second button failing on a phone after a fast scroll.

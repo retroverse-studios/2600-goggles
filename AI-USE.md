@@ -8,7 +8,7 @@ This is about the front page only. Each tool it links to has a statement of its 
 
 - **Plan.** Suggested the shape of the page, a list that starts from what the visitor has, and the switch that takes the goggles off.
 - **Code.** Wrote the page, its styles, the program that makes the galloping horse, and the tests.
-- **Art.** Chose the sunset colours behind the horse. The icon is theirs too.
+- **Art.** Chose the sunset colours behind the horse. Drew the icon, and wrote out Ode to Joy as music.
 - **Text.** Wrote the page's words, the README, the journal and this file.
 
 ## What I did
@@ -18,6 +18,7 @@ The idea is mine: a world where everything came out of an Atari 2600, with my co
 ## What AI did not make
 
 - The horse. Eadweard Muybridge photographed it in 1878. Picture Cart's converter turned the photographs into 2600 pictures.
+- The photo of the Earth, by the crew of Apollo 8 (credit: NASA), and the stills from three old films.
 - *Drunken Sailor*, a traditional song. The recording is from our own Two Voices cartridge, which was made with AI help.
 - The knowledge of the hardware that all of this rests on.
 
@@ -25,7 +26,7 @@ The idea is mine: a world where everything came out of an Atari 2600, with my co
 
 I check the work by using it. I do not review the code line by line; the automated checks below do that job.
 
-`make test` opens the page in Chrome with no window, at desk and phone sizes. It checks that the film plays and pauses, that the goggles come off and go back on, that every picture and inside link is there, that nothing scrolls sideways, and that the page asks no other site for anything.
+`make test` opens the page in Chrome with no window, at desk and phone sizes. It checks that the film plays and pauses, that the goggles come off and go back on and the other pictures change with them, that every picture and inside link is there, that nothing scrolls sideways, and that the page asks no other site for anything.
 
 Mistakes may remain. If you find one, please [open an issue](https://github.com/retroverse-studios/2600-goggles/issues) or send a pull request.
 

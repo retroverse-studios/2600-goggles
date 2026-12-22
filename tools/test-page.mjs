@@ -30,6 +30,12 @@ async function visit(name, size) {
     await c.js('document.getElementById("goggles").click()');
     ok(on !== await c.js(PICTURE) && await c.js('document.documentElement.dataset.goggles') === 'off', name + ': goggles off');
     if (shots) await c.shot(path.join(shots, name + '-off.png'), true);
+    ok(await c.until('[...document.querySelectorAll("img[data-off]")].every((i) => i.getAttribute("src") === i.dataset.off && i.alt === i.dataset.offAlt && i.complete && i.naturalWidth)', 5000), name + ': the other pictures show what they came from');
+    ok(await c.js('new Set([...document.querySelectorAll(".card img")].map((i) => Math.round(i.getBoundingClientRect().height))).size === 1'), name + ': card pictures stay one height');
+    await c.js('scrollTo(0, 1500)'); ok(await c.until('!document.getElementById("flip").hidden', 3000), name + ': the button follows down the page');
+    await c.js('document.getElementById("flip").click()'); ok(await c.until('[...document.querySelectorAll("img[data-off]")].every((i) => i.getAttribute("src") !== i.dataset.off && i.complete && i.naturalWidth)', 5000), name + ': and puts the goggles back on');
+    await c.js('scrollTo(0, 0)'); ok(await c.until('document.getElementById("flip").hidden', 3000), name + ': and goes away at the top');
+    await c.js('document.getElementById("goggles").click()');
     await c.js('document.getElementById("goggles").click()'); ok(on === await c.js(PICTURE), name + ': goggles back on');
     ok(await c.js('document.documentElement.scrollWidth <= innerWidth'), name + ': no sideways scroll');
     ok(await c.js('new Set([...document.querySelectorAll(".card img")].map((i) => Math.round(i.getBoundingClientRect().height))).size === 1'), name + ': card pictures are one height');

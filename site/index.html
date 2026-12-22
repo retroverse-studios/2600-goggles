@@ -40,21 +40,21 @@
 <main>
 <section id="tools"><div class="in">
   <h2>What have you got?</h2>
-  <p class="lead">All four are free and work in your browser. Whatever you open stays on your computer.</p>
+  <p class="lead">Take the goggles off to see what each one started from. All four are free and work in your browser. Whatever you open stays on your computer.</p>
   <div class="cards">
-    <a class="card" href="https://picture-cart.retroverse.studio/"><img src="img/picture-cart.png" width="640" height="448" alt="A lighthouse at sunset, drawn in 2600 colours" loading="lazy"><div>
+    <a class="card" href="https://picture-cart.retroverse.studio/"><img src="img/picture-cart.png" data-off="img/picture-cart-off.jpg" data-off-alt="The photo: the Earth half in shadow, seen from Apollo 8" width="640" height="448" alt="The Earth in space, in white and blue blocks" loading="lazy"><div>
       <p class="have">A photo</p><h3>Picture Cart</h3><p>Turns up to 16 photos into a cartridge, as a slideshow with a title screen. Play it on the page or save the file.</p></div></a>
-    <a class="card" href="https://song-to-atari.retroverse.studio/"><img src="img/song-to-atari.png" width="640" height="280" alt="Ode to Joy as rows of coloured blocks, with the bass line below" loading="lazy"><div>
+    <a class="card" href="https://song-to-atari.retroverse.studio/"><img src="img/song-to-atari.png" data-off="img/song-to-atari-off.svg" data-off-alt="The first four bars of Ode to Joy as written music" width="640" height="280" alt="Ode to Joy as rows of coloured blocks, with the bass line below" loading="lazy"><div>
       <p class="have">A song, or just a hum</p><h3>Song to Atari</h3><p>Plays your tune on the console's two sound channels: one for the tune, one for the bass. Open a MIDI file or hum, fix any wrong notes, then save the sound.</p></div></a>
-    <a class="card" href="https://film-to-atari.retroverse.studio/make.html"><img src="img/film-clip.png" width="384" height="264" alt="The outlaw from The Great Train Robbery, in gold on black" loading="lazy"><div>
+    <a class="card" href="https://film-to-atari.retroverse.studio/make.html"><img src="img/film-clip.png" data-off="img/film-clip-off.jpg" data-off-alt="The same frame of the film: a man with a moustache points a gun at us" width="384" height="264" alt="The outlaw from The Great Train Robbery, in gold on black" loading="lazy"><div>
       <p class="have">A film clip</p><h3>Film to Atari</h3><p>Puts up to 17 seconds of video on an ordinary cartridge, with its sound, in the look you pick. Longer clips can be a set of cartridges.</p></div></a>
-    <a class="card" href="https://binary-to-atari.retroverse.studio/"><img src="img/binary-to-atari.png" width="256" height="256" alt="A square of coloured dots: the bytes of a photo file" loading="lazy"><div>
+    <a class="card" href="https://binary-to-atari.retroverse.studio/"><img src="img/binary-to-atari.png" data-off="img/binary-to-atari-off.jpg" data-off-alt="The photo itself: a horse and rider at full gallop" width="256" height="256" alt="A square of coloured dots: the bytes of a photo file" loading="lazy"><div>
       <p class="have">Any file at all</p><h3>Binary to Atari</h3><p>Draws the raw bytes in the console's colours and plays them through its sound chip. The picture here is a photo of the horse above, read as bytes.</p></div></a>
   </div>
 </div></section>
 
 <section id="pictures"><div class="in show">
-  <a href="https://picture-house.retroverse.studio/"><img src="img/picture-house.png" width="640" height="448" alt="The face of the moon with a rocket in its eye, in blocks of blue" loading="lazy"></a>
+  <a href="https://picture-house.retroverse.studio/"><img src="img/picture-house.png" data-off="img/picture-house-off.jpg" data-off-alt="The film itself: the face of the moon with a rocket in its eye" width="640" height="448" alt="The face of the moon with a rocket in its eye, in blocks of blue" loading="lazy"></a>
   <div>
     <h2>The All-Day Picture House</h2>
     <p>A trip to the pictures. It shows old films round the clock, and everyone watching sees the same moment. The moon with a rocket in its eye is from Georges M&eacute;li&egrave;s, 1902.</p>
@@ -63,7 +63,7 @@
   </div>
 </div>
 <div class="in show next">
-  <a href="https://film-to-atari.retroverse.studio/"><img src="img/film-to-atari.png" width="384" height="264" alt="A dancer whirling her wide sleeves, in orange and green on black" loading="lazy"></a>
+  <a href="https://film-to-atari.retroverse.studio/"><img src="img/film-to-atari.png" data-off="img/film-to-atari-off.jpg" data-off-alt="The film itself: a dancer whirling her wide pink sleeves" width="384" height="264" alt="A dancer whirling her wide sleeves, in orange and green on black" loading="lazy"></a>
   <div>
     <h2>Eight films on cartridges</h2>
     <p>Films on ordinary 2600 cartridges, up to 17 seconds each, most of them with a piano playing. The console's own processor does all the work.</p>
@@ -99,16 +99,19 @@
   <h2>Who made this, and how</h2>
   <p>I am Michael Borck. I have followed the Atari 2600 scene for years and I am not an expert on the machine. The people who worked out the hardware, wrote the emulators and shared what they knew are.</p>
   <p>This page and the tools it links to are made with the help of generative AI models, under my direction. <a href="ai-use.html">How AI is used here</a> has the details.</p>
-  <p>The horse is from <a href="https://commons.wikimedia.org/wiki/File:The_Horse_in_Motion_high_res.jpg">The Horse in Motion</a>, which is in the public domain.</p>
+  <p>The horse is from <a href="https://commons.wikimedia.org/wiki/File:The_Horse_in_Motion_high_res.jpg">The Horse in Motion</a>, which is in the public domain, as are the films the other pictures come from. The Earth is <a href="https://images.nasa.gov/details/as08-14-2383">Earthrise</a>, taken by the crew of Apollo 8 in 1968. Credit: NASA, which does not endorse this page.</p>
 </div></div></section>
 </main>
 
+<button class="main" id="flip" type="button" hidden>Take the goggles off</button>
+
 <footer><div class="in">A <a href="https://retroverse.studio/">RetroVerse Studios</a> project. This project is not made or approved by Atari. <a href="https://github.com/retroverse-studios/2600-goggles">Source on GitHub</a>.</div></footer>
-<noscript><style>.knobs{display:none}</style></noscript>
+<noscript><style>.knobs,#flip{display:none}</style></noscript>
 <script>
 (function () {
   var FRAMES = 11, RATE = 90, root = document.documentElement, tv = document.getElementById('tv'), pen = tv.getContext('2d');
   var toggle = document.getElementById('goggles'), still = document.getElementById('still'), at = 0, timer = 0;
+  var flip = document.getElementById('flip'), pairs = [].map.call(document.querySelectorAll('img[data-off]'), function (img) { return { img: img, on: img.getAttribute('src'), alt: img.alt }; });
   var film = { on: new Image(), off: new Image() };
   function draw() {
     var on = root.dataset.goggles === 'on', strip = film[on ? 'on' : 'off'], w = strip.naturalWidth / FRAMES;
@@ -123,8 +126,13 @@
   film.on.onload = film.off.onload = draw; film.on.src = 'img/horse-2600.png'; film.off.src = 'img/horse.jpg';
   toggle.onclick = function () {
     var on = root.dataset.goggles !== 'on'; root.dataset.goggles = on ? 'on' : 'off';
-    toggle.textContent = on ? 'Take the goggles off' : 'Put the goggles on'; draw();
+    toggle.textContent = flip.textContent = on ? 'Take the goggles off' : 'Put the goggles on'; draw();
+    pairs.forEach(function (p) { p.img.src = on ? p.on : p.img.dataset.off; p.img.alt = on ? p.alt : p.img.dataset.offAlt; });
   };
+  flip.onclick = toggle.onclick;
+  // The second button follows you down the page once the first is out of sight
+  function follow() { flip.hidden = toggle.getBoundingClientRect().bottom > 0; }
+  addEventListener('scroll', follow, { passive: true }); addEventListener('resize', follow); follow();
   still.onclick = function () { run(!timer); };
   run(!matchMedia('(prefers-reduced-motion: reduce)').matches);
 })();
