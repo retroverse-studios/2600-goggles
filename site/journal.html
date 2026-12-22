@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en" data-goggles="on">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Journal · 2600 Goggles</title>
+<meta name="description" content="What was asked, what came back, what was turned down and why, in the order it happened. Newest at the bottom. Michael's words are shortened and tidied. &quot;The model&quot; is the generative AI model in…">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="bands" aria-hidden="true"></div>
+<header class="bar"><div class="in"><a class="home" href="index.html">2600 Goggles</a><a href="index.html#tools">Tools</a><a href="ai-use.html">How AI is used</a><a href="journal.html">Journal</a></div></header>
+<div class="doc-head"><div class="in"><h1>Journal</h1></div></div>
+<main class="in doc-wrap">
+<article class="doc">
+<p>What was asked, what came back, what was turned down and why, in the order it happened. Newest at the bottom. Michael's words are shortened and tidied. "The model" is the generative AI model in the session.</p>
+<h2 id="2026-12-22-session-1-the-idea-and-the-page">2026-12-22, session 1: the idea and the page</h2>
+<h3 id="1-a-world-where-everything-came-out-of-a-2600">1. A world where everything came out of a 2600</h3>
+<p>Michael had Binary to Atari, Picture Cart and Cartwright, with Song to Atari on the way, and asked whether they should share a landing page: a world where all output came from an Atari 2600. He also wanted to show a film on the console without an ARM chip in the cartridge, and remembered the telnet address that played Star Wars in text.</p>
+<p>The model said yes to the page, and suggested arranging it by what the visitor has (a photo, a song, a film) and not by tool. It suggested the name 2600 Goggles, from Michael's own words.</p>
+<h3 id="2-two-films-not-one">2. Two films, not one</h3>
+<p>Michael asked about using MovieCart, by Lodef Mode, instead of starting again: is its GPL 2 licence good or bad, and should we fork it? He also asked for a film streaming all day from his own server.</p>
+<p>The model looked at the repository. MovieCart is active, with a new version in December 2025 and a fix in January 2026. It needs its own cartridge hardware, and a 30-second film in its format is about 4.5 MB, too big for an ordinary cartridge file. The encoder's main source file carries a second licence that allows its use only with TouchDesigner. So: no fork. The plan for Film to Atari is our own converter that can save both an ordinary cartridge and a MovieCart file.</p>
+<h3 id="3-the-page">3. The page</h3>
+<p>The top of the page is Muybridge's galloping horse, cut from the 1878 plate and converted by Picture Cart's own code. Four treatments were compared. The 96-wide picture was sharper but small on the screen; the 40-wide one filled it and still read as a horse. Grey looked dull, so the sky became a sunset in bands, one of the console's best-known tricks.</p>
+<p>Taking the goggles off changes the whole page, not only the film.</p>
+<h3 id="4-the-models-mistakes">4. The model's mistakes</h3>
+<ul>
+<li>It said earlier in the day that it could not tell which chip MovieCart uses. The repository says: a Microchip dsPIC33.</li>
+<li>Its first run of the horse program failed because the shell passed two settings as one.</li>
+</ul>
+
+</article></main>
+<footer><div class="in">Made from <code>JOURNAL.md</code> in the <a href="https://github.com/retroverse-studios/2600-goggles">repository</a>. A <a href="https://retroverse.studio/">RetroVerse Studios</a> project.</div></footer>
+</body>
+</html>

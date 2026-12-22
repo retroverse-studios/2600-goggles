@@ -1,0 +1,28 @@
+# Journal
+
+What was asked, what came back, what was turned down and why, in the order it happened. Newest at the bottom. Michael's words are shortened and tidied. "The model" is the generative AI model in the session.
+
+## 2026-12-22, session 1: the idea and the page
+
+### 1. A world where everything came out of a 2600
+
+Michael had Binary to Atari, Picture Cart and Cartwright, with Song to Atari on the way, and asked whether they should share a landing page: a world where all output came from an Atari 2600. He also wanted to show a film on the console without an ARM chip in the cartridge, and remembered the telnet address that played Star Wars in text.
+
+The model said yes to the page, and suggested arranging it by what the visitor has (a photo, a song, a film) and not by tool. It suggested the name 2600 Goggles, from Michael's own words.
+
+### 2. Two films, not one
+
+Michael asked about using MovieCart, by Lodef Mode, instead of starting again: is its GPL 2 licence good or bad, and should we fork it? He also asked for a film streaming all day from his own server.
+
+The model looked at the repository. MovieCart is active, with a new version in December 2025 and a fix in January 2026. It needs its own cartridge hardware, and a 30-second film in its format is about 4.5 MB, too big for an ordinary cartridge file. The encoder's main source file carries a second licence that allows its use only with TouchDesigner. So: no fork. The plan for Film to Atari is our own converter that can save both an ordinary cartridge and a MovieCart file.
+
+### 3. The page
+
+The top of the page is Muybridge's galloping horse, cut from the 1878 plate and converted by Picture Cart's own code. Four treatments were compared. The 96-wide picture was sharper but small on the screen; the 40-wide one filled it and still read as a horse. Grey looked dull, so the sky became a sunset in bands, one of the console's best-known tricks.
+
+Taking the goggles off changes the whole page, not only the film.
+
+### 4. The model's mistakes
+
+- It said earlier in the day that it could not tell which chip MovieCart uses. The repository says: a Microchip dsPIC33.
+- Its first run of the horse program failed because the shell passed two settings as one.

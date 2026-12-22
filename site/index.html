@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en" data-goggles="on">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2600 Goggles: the world as an Atari 2600 would show it</title>
+<meta name="description" content="Imagine everything reached you through an Atari 2600. Free tools that turn photos, files and game ideas into cartridges, with songs and films to come.">
+<meta property="og:title" content="2600 Goggles">
+<meta property="og:description" content="Imagine everything reached you through an Atari 2600.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://2600-goggles.retroverse.studio/">
+<meta property="og:image" content="https://2600-goggles.retroverse.studio/img/card.png">
+<link rel="canonical" href="https://2600-goggles.retroverse.studio/">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="bands" aria-hidden="true"></div>
+<header class="bar"><div class="in">
+  <a class="home" href="index.html">2600 Goggles</a>
+  <a href="#tools">Tools</a><a href="#soon">Coming soon</a><a href="#songs">Songs</a><a href="https://2600.retroverse.studio/">Our 2600 games</a>
+</div></header>
+
+<div class="hero"><div class="in">
+  <div>
+    <h1>Imagine everything reached you through an Atari&nbsp;2600</h1>
+    <p class="sub">Every photo, every song, every trip to the pictures, on a games console from 1977. These tools take things you already have and show you how they would look and sound there.</p>
+  </div>
+  <figure class="set">
+    <canvas id="tv" width="548" height="384" role="img" aria-label="A horse and rider at full gallop, on a loop"></canvas>
+    <div class="knobs">
+      <button class="main" id="goggles" type="button">Take the goggles off</button>
+      <button id="still" type="button">Pause</button>
+    </div>
+    <figcaption>Eadweard Muybridge photographed this horse, Sallie Gardner, in 1878. With the goggles on, each frame is 40 blocks across and 192 lines down, with two colours to a line, which is what the console can draw. The sunset is ours.</figcaption>
+  </figure>
+</div></div>
+
+<main>
+<section id="tools"><div class="in">
+  <h2>What have you got?</h2>
+  <p class="lead">Each of these is free and works in your browser. Your photos, files and cartridges stay on your computer.</p>
+  <div class="cards">
+    <a class="card" href="https://picture-cart.retroverse.studio/"><img src="img/picture-cart.png" width="640" height="448" alt="A lighthouse at sunset, drawn in 2600 colours" loading="lazy"><div>
+      <p class="have">A photo</p><h3>Picture Cart</h3><p>Turns up to 16 photos into a cartridge, as a slideshow with a title screen. Play it on the page or save the file.</p></div></a>
+    <a class="card" href="https://binary-to-atari.retroverse.studio/"><img src="img/binary-to-atari.png" width="256" height="256" alt="A square of coloured dots: the bytes of a photo file" loading="lazy"><div>
+      <p class="have">Any file at all</p><h3>Binary to Atari</h3><p>Draws the raw bytes in the console's colours and plays them through its sound chip. The picture here is a photo of the horse above, read as bytes.</p></div></a>
+    <a class="card" href="https://cartwright.retroverse.studio/"><img class="cover" src="img/cartwright.png" width="1280" height="800" alt="Cartwright, with a game open for editing" loading="lazy"><div>
+      <p class="have">An idea for a game</p><h3>Cartwright</h3><p>A workshop for making 2600 games. Draw and set rules without code, write the code yourself, or mix the two.</p></div></a>
+    <a class="card" href="https://title-cart.retroverse.studio/"><img src="img/title-cart.png" width="640" height="424" alt="A title screen made by Title Cart" loading="lazy"><div>
+      <p class="have">An old game with no title screen</p><h3>Title Cart</h3><p>Gives almost any 2K or 4K cartridge file a title in your words, and a menu for the console's switches.</p></div></a>
+  </div>
+</div></section>
+
+<section id="soon"><div class="in">
+  <h2>Coming soon</h2>
+  <p class="lead">These are plans. There is nothing to try yet.</p>
+  <div class="cards three">
+    <div class="card soon"><div><p class="have">A song</p><h3>Song to Atari</h3><p>Finds the tune, gives it a bass line, and plays both on the console's two sound channels.</p></div></div>
+    <div class="card soon"><div><p class="have">A film clip</p><h3>Film to Atari</h3><p>Turns about 30 seconds of video into a cartridge, with no extra processor inside it. The horse is a sketch of how it might look.</p></div></div>
+    <div class="card soon"><div><p class="have">A terminal window</p><h3>The all-day picture house</h3><p>Old films in Atari colours, playing round the clock. Type one line in a terminal and watch.</p></div></div>
+  </div>
+</div></section>
+
+<section id="songs"><div class="in show">
+  <img src="img/two-voices.png" width="640" height="424" alt="A sailing ship on a blue sea, with the words of Drunken Sailor below" loading="lazy">
+  <div>
+    <h2>What they would sing</h2>
+    <p>The console can play two notes at once, and many of them are a little out of tune. Two Voices is a set of singalong cartridges made for it: nursery rhymes, carols, hymns, sea shanties and more.</p>
+    <p><label for="shanty">Drunken Sailor, from the sea shanties cartridge</label></p>
+    <audio id="shanty" controls preload="none" src="audio/drunken-sailor.mp3"></audio>
+    <p><a href="https://two-voices.retroverse.studio/">Play the Two Voices cartridges</a></p>
+  </div>
+</div></section>
+
+<section id="made"><div class="in"><div class="maker">
+  <h2>Who made this, and how</h2>
+  <p>I am Michael Borck. I have followed the Atari 2600 scene for years and I am not an expert on the machine. The people who worked out the hardware, wrote the emulators and shared what they knew are.</p>
+  <p>This page and the tools it links to are made with the help of generative AI models, under my direction. <a href="ai-use.html">How AI is used here</a> has the details.</p>
+  <p>The horse is from <a href="https://commons.wikimedia.org/wiki/File:The_Horse_in_Motion_high_res.jpg">The Horse in Motion</a>, which is in the public domain.</p>
+</div></div></section>
+</main>
+
+<footer><div class="in">A <a href="https://retroverse.studio/">RetroVerse Studios</a> project. This project is not made or approved by Atari. <a href="https://github.com/retroverse-studios/2600-goggles">Source on GitHub</a>.</div></footer>
+<noscript><style>.knobs{display:none}</style></noscript>
+<script>
+(function () {
+  var FRAMES = 11, RATE = 90, root = document.documentElement, tv = document.getElementById('tv'), pen = tv.getContext('2d');
+  var toggle = document.getElementById('goggles'), still = document.getElementById('still'), at = 0, timer = 0;
+  var film = { on: new Image(), off: new Image() };
+  function draw() {
+    var on = root.dataset.goggles === 'on', strip = film[on ? 'on' : 'off'], w = strip.naturalWidth / FRAMES;
+    if (!w) return;
+    pen.imageSmoothingEnabled = !on;
+    pen.drawImage(strip, at * w, 0, w, strip.naturalHeight, 0, 0, tv.width, tv.height);
+  }
+  function run(yes) {
+    clearInterval(timer); timer = yes ? setInterval(function () { at = (at + 1) % FRAMES; draw(); }, RATE) : 0;
+    still.textContent = yes ? 'Pause' : 'Play';
+  }
+  film.on.onload = film.off.onload = draw; film.on.src = 'img/horse-2600.png'; film.off.src = 'img/horse.jpg';
+  toggle.onclick = function () {
+    var on = root.dataset.goggles !== 'on'; root.dataset.goggles = on ? 'on' : 'off';
+    toggle.textContent = on ? 'Take the goggles off' : 'Put the goggles on'; draw();
+  };
+  still.onclick = function () { run(!timer); };
+  run(!matchMedia('(prefers-reduced-motion: reduce)').matches);
+})();
+</script>
+</body>
+</html>

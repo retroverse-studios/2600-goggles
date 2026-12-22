@@ -1,0 +1,67 @@
+/* 2600 Goggles. No outside fonts or scripts. The page has two looks: goggles on (a 2600
+   sunset in a dark room) and goggles off (plain paper). html[data-goggles="off"] swaps them. */
+:root {
+  --bg: #0b0b0e; --card: #17171d; --text: #ecebe4; --muted: #aaa9b3; --line: #31313c;
+  --link: #8cc4f5; --hot: #fcfc54; --on-hot: #111; --round: 0px;
+  --head: ui-monospace, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace;
+  --body: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+html[data-goggles="off"] {
+  --bg: #f4f0e6; --card: #fffdf7; --text: #26231d; --muted: #645f53; --line: #d9d2c0;
+  --link: #1f5c94; --hot: #26231d; --on-hot: #fffdf7; --round: 10px;
+  --head: Georgia, "Times New Roman", serif;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 17px/1.6 var(--body); }
+.in { max-width: 1060px; margin: 0 auto; padding: 0 22px; }
+a { color: var(--link); } a:hover { color: var(--hot); }
+:focus-visible { outline: 3px solid var(--link); outline-offset: 3px; }
+h1, h2, h3 { font-family: var(--head); line-height: 1.12; }
+code { font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 0.9em; }
+
+.bands { height: 10px; background: linear-gradient(#a71a1a 0 20%, #c84848 20% 40%, #d08040 40% 60%, #d2d240 60% 80%, #fcfc54 80%); }
+html[data-goggles="off"] .bands { background: var(--line); height: 2px; }
+.bar .in { display: flex; flex-wrap: wrap; gap: 6px 22px; align-items: baseline; padding-top: 14px; padding-bottom: 14px; }
+.bar a { color: var(--muted); text-decoration: none; padding: 6px 0; } .bar a:hover { color: var(--text); }
+.bar .home { font: 700 18px var(--head); color: var(--text); margin-right: auto; }
+
+.hero .in { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: 44px; align-items: center; padding-top: 44px; padding-bottom: 60px; }
+h1 { font-size: clamp(34px, 4.7vw, 54px); margin: 0 0 18px; }
+.sub { font-size: 19px; margin: 0; max-width: 40ch; }
+.set { margin: 0; }
+.set canvas { display: block; width: 100%; aspect-ratio: 10 / 7; background: #000; border: 12px solid var(--card); outline: 1px solid var(--line); border-radius: var(--round); image-rendering: pixelated; }
+html[data-goggles="off"] .set canvas { image-rendering: auto; }
+.set figcaption { color: var(--muted); font-size: 15px; margin-top: 12px; }
+.knobs { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 14px; }
+button { font: 700 16px var(--body); min-height: 46px; padding: 10px 18px; border: 2px solid var(--hot); border-radius: var(--round); background: none; color: var(--text); cursor: pointer; }
+button.main { background: var(--hot); color: var(--on-hot); }
+
+section { padding: 52px 0; border-top: 1px solid var(--line); }
+h2 { font-size: clamp(26px, 3.4vw, 36px); margin: 0 0 8px; }
+.lead { color: var(--muted); margin: 0 0 28px; max-width: 62ch; }
+.cards { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px; }
+.three { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.card { display: flex; flex-direction: column; background: var(--card); border: 1px solid var(--line); border-radius: var(--round); overflow: hidden; color: var(--text); text-decoration: none; }
+a.card:hover { border-color: var(--hot); color: var(--text); }
+.card img { width: 100%; aspect-ratio: 640 / 424; object-fit: contain; background: #000; image-rendering: pixelated; display: block; }
+.card img.cover { object-fit: cover; object-position: left top; }
+.card div { padding: 16px 20px 20px; }
+.have { color: var(--muted); margin: 0; font-size: 15px; }
+h3 { font-size: 22px; margin: 2px 0 8px; } .card p:last-child { margin: 0; }
+.soon { border-style: dashed; }
+.soon .have::after { content: "Coming soon"; float: right; color: var(--text); font-weight: 700; }
+.show { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 36px; align-items: center; }
+.show img { width: 100%; image-rendering: pixelated; display: block; border-radius: var(--round); }
+audio { width: 100%; margin-top: 6px; }
+.maker { max-width: 66ch; }
+footer { border-top: 1px solid var(--line); color: var(--muted); font-size: 15px; padding: 26px 0 40px; }
+
+.doc-head { border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); background: var(--card); }
+.doc-head h1 { padding: 30px 0 24px; margin: 0; font-size: clamp(28px, 4vw, 40px); }
+.doc-wrap { padding-top: 14px; padding-bottom: 50px; } .doc { max-width: 760px; }
+.doc h2 { font-size: 24px; margin: 1.7em 0 0.4em; }
+
+@media (max-width: 820px) {
+  .hero .in, .show { grid-template-columns: minmax(0, 1fr); gap: 26px; padding-top: 24px; }
+  .cards, .three { grid-template-columns: minmax(0, 1fr); }
+}
