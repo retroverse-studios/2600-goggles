@@ -30,3 +30,7 @@ Taking the goggles off changes the whole page, not only the film.
 ### 5. Publishing, and films get their own session
 
 Michael chose to publish, and to build Film to Atari on MovieCart: the hard work is done, and that is how open source works. So MovieCart files come first and an ordinary cartridge later. The converter will still be our own, because of the encoder's second licence. That work moves to a session of its own.
+
+### 6. The ordinary cartridge after all
+
+Michael asked whether MovieCart is hardware. It is: a cartridge with a card slot and a small processor that feeds the console. The model should have said what that meant for his own consoles before he chose. It then suggested an ordinary cartridge first. Michael agreed and saw a simpler way: Picture Cart already converts one picture, so convert the film frame by frame and join them, with no MovieCart at all. That is now the plan.
