@@ -43,7 +43,7 @@ h2 { font-size: clamp(26px, 3.4vw, 36px); margin: 0 0 8px; }
 .three { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 .card { display: flex; flex-direction: column; background: var(--card); border: 1px solid var(--line); border-radius: var(--round); overflow: hidden; color: var(--text); text-decoration: none; }
 a.card:hover { border-color: var(--hot); color: var(--text); }
-.card img { width: 100%; aspect-ratio: 640 / 424; object-fit: contain; background: #000; image-rendering: pixelated; display: block; }
+.card img { width: 100%; height: auto; aspect-ratio: 640 / 424; object-fit: contain; background: #000; image-rendering: pixelated; display: block; }
 .card img.cover { object-fit: cover; object-position: left top; }
 .card div { padding: 16px 20px 20px; }
 .have { color: var(--muted); margin: 0; font-size: 15px; }
@@ -51,7 +51,7 @@ h3 { font-size: 22px; margin: 2px 0 8px; } .card p:last-child { margin: 0; }
 .soon { border-style: dashed; }
 .soon .have::after { content: "Coming soon"; float: right; color: var(--text); font-weight: 700; }
 .show { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 36px; align-items: center; }
-.show img { width: 100%; image-rendering: pixelated; display: block; border-radius: var(--round); }
+.show img { width: 100%; height: auto; image-rendering: pixelated; display: block; border-radius: var(--round); }
 audio { width: 100%; margin-top: 6px; }
 .maker { max-width: 66ch; }
 footer { border-top: 1px solid var(--line); color: var(--muted); font-size: 15px; padding: 26px 0 40px; }

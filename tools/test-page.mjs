@@ -32,6 +32,7 @@ async function visit(name, size) {
     if (shots) await c.shot(path.join(shots, name + '-off.png'), true);
     await c.js('document.getElementById("goggles").click()'); ok(on === await c.js(PICTURE), name + ': goggles back on');
     ok(await c.js('document.documentElement.scrollWidth <= innerWidth'), name + ': no sideways scroll');
+    ok(await c.js('new Set([...document.querySelectorAll(".card img")].map((i) => Math.round(i.getBoundingClientRect().height))).size === 1'), name + ': card pictures are one height');
     const inside = await c.js('[...document.querySelectorAll("a[href]")].map((a) => a.getAttribute("href")).filter((h) => !/^https?:/.test(h))');
     for (const h of new Set(inside)) ok(h[0] === '#' ? await c.js(`!!document.querySelector(${JSON.stringify(h)})`) : fs.existsSync(path.join(site, h.split('#')[0])), `${name}: link ${h}`);
     ok(c.asked.every((u) => u.startsWith(home) || u.startsWith('data:')), name + ': nothing asked for outside');
