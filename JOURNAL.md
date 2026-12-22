@@ -42,3 +42,7 @@ Film to Atari was built in a session of its own and went live with the horse pla
 ### 8. Look, watch, listen first
 
 Michael asked for the picture house to come above Cartwright and Title Cart: looking, watching and listening are what the page is about, and those two belong but matter less here. The songs moved up as well, and the two workshop tools have a section of their own below.
+
+### 9. Song to Atari goes live
+
+Song to Atari was built in a session of its own, and Michael put it live. It moves from "Coming soon" to the top of the listening section, above Two Voices. Film to Atari stays under "Coming soon" while he works on how its films look; its card now says that six films play.
