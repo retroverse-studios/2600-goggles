@@ -64,3 +64,7 @@ Michael asked for a review of the page. The model found that the best offer, bri
 The last idea from the review: taking the goggles off now changes six more pictures into what they came from. The Earth is NASA's photo, the outlaw, the dancer and the moon are the film frames, the coloured dots are the photo of the horse, and the song is written music. A second button follows the visitor down the page.
 
 Picture Cart's lighthouse gave way to the Earth, which is a real photo and what Picture Cart now opens with. The Earth took three tries: stretched, then small and grey, then close up in 40 blocks. The test caught the second button failing on a phone after a fast scroll.
+
+## 2026-12-23, the trailer
+
+Made with Trailerwright by recording this page, the converter pages and the cartridges they make. The paintings, music and voice were made with generative AI models. A button beside the first one plays it where the horse is.

@@ -13,6 +13,8 @@
 <link rel="canonical" href="https://2600-goggles.retroverse.studio/">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="trailer/player.css">
+<script src="trailer/player.js" defer></script>
 </head>
 <body>
 <div class="bands" aria-hidden="true"></div>
@@ -25,9 +27,10 @@
   <div>
     <h1>Imagine everything reached you through an Atari&nbsp;2600</h1>
     <p class="sub">Every photo, every song, every trip to the pictures, on a games console from 1977. These tools take things you already have and show you how they would look and sound there.</p>
-    <p class="start"><a class="go" href="#tools">Try it with something of yours</a></p>
+    <p class="start"><a class="go" href="#tools">Try it with something of yours</a>
+<!-- trailer --><a class="go quiet" data-poster="trailer/goggles.jpg" data-trailer data-captions="trailer/goggles.vtt" href="trailer/goggles.mp4" data-made="The pages and the cartridges they make were recorded as they ran. The paintings, music and voice were made with generative AI models." aria-label="Watch the 2600 Goggles trailer, 52 seconds">Watch the trailer <span class="rv-time">0:52</span></a><!-- /trailer --></p>
   </div>
-  <figure class="set">
+  <figure class="set" data-trailer-stage>
     <canvas id="tv" width="548" height="384" role="img" aria-label="A horse and rider at full gallop, on a loop"></canvas>
     <div class="knobs">
       <button class="main" id="goggles" type="button">Take the goggles off</button>

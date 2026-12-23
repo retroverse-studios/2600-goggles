@@ -9,6 +9,7 @@ This is about the front page only. Each tool it links to has a statement of its 
 - **Plan.** Suggested the shape of the page, a list that starts from what the visitor has, and the switch that takes the goggles off.
 - **Code.** Wrote the page, its styles, the program that makes the galloping horse, and the tests.
 - **Art.** Chose the sunset colours behind the horse. Drew the icon, and wrote out Ode to Joy as music.
+- **Trailer.** Made with [Trailerwright](https://github.com/retroverse-studios/trailerwright): models wrote the words and the shot list, painted the pictures between the recorded scenes, made the music and spoke the narration.
 - **Text.** Wrote the page's words, the README, the journal and this file.
 
 ## What I did
